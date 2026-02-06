@@ -1,4 +1,3 @@
-## Hi there 👋
 
 # 💫 About Me:
 Hi, I’m Swochhandita Ghimire (Swochhu)<br><br>🔭 I’m currently working on:<br>Building backend projects using Java, Spring Boot, and REST APIs, while strengthening my core CS concepts.<br><br>🤝 I’m looking to collaborate on:<br>Beginner-friendly Java, Spring Boot, and backend development projects.<br><br>🆘 I’m looking for help with:<br>Spring Boot best practices, clean architecture, and real-world backend workflows.<br><br>🌱 I’m currently learning:<br>Spring MVC, RESTful APIs, exception handling, and backend fundamentals (one bug at a time 🐛).<br><br>💬 Ask me about:<br>Java basics, Spring Boot concepts, DTOs, REST APIs, and student tech life.<br><br>⚡ Fun fact:<br>I love turning confusing backend concepts into “ohhh that makes sense” moments 😄
